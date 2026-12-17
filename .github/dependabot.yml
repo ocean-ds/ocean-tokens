@@ -6,7 +6,5 @@ updates:
       interval: 'weekly'
     reviewers:
       - 'ocean-ds/developers'
-    assignees:
-      - 'GabrielFn'
     commit-message:
       prefix: 'chore'
