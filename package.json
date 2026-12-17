@@ -57,7 +57,7 @@
     "postcss": "8.4.31",
     "prettier": "^2.5.0",
     "pretty-quick": "^3.1.2",
-    "semantic-release": "^25.0.1",
+    "semantic-release": "^26.0.2",
     "theo": "^8.1.5",
     "through2": "^4.0.2",
     "vinyl": "^2.2.1",
