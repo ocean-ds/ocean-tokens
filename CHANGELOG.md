@@ -1,3 +1,10 @@
+## [3.11.1](https://github.com/ocean-ds/ocean-tokens/compare/v3.11.0...v3.11.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** ferramentas de build deixam de ser instaladas por quem usa o pacote ([#308](https://github.com/ocean-ds/ocean-tokens/issues/308)) ([5b655e9](https://github.com/ocean-ds/ocean-tokens/commit/5b655e9dfadc431e09ac2401520aa7f36ed71075))
+
 # [3.11.0](https://github.com/ocean-ds/ocean-tokens/compare/v3.10.1...v3.11.0) (2026-12-17)
 
 
