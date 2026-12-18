@@ -8,3 +8,18 @@ updates:
       - 'ocean-ds/developers'
     commit-message:
       prefix: 'chore'
+    # Junta as atualizações pequenas (minor e patch) num PR por semana, em vez
+    # de um PR por pacote. Atualização major continua vindo sozinha, porque
+    # pode quebrar e pede revisão própria (ex.: semantic-release 26, que exige
+    # outro Node).
+    groups:
+      correcoes-de-seguranca:
+        applies-to: security-updates
+        update-types:
+          - 'minor'
+          - 'patch'
+      atualizacoes-pequenas:
+        applies-to: version-updates
+        update-types:
+          - 'minor'
+          - 'patch'
